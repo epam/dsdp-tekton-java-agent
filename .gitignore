@@ -1,0 +1,12 @@
+# Maven output
+target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# macOS
+.DS_Store
+
+### VS Code ###
+.vscode/

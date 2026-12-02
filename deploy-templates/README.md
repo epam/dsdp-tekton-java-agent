@@ -4,15 +4,15 @@
 
 A Helm chart for Kubernetes
 
-**Homepage:** <OSS-DDM>
+**Homepage:** <https://github.com/epam/dsdp-tekton-java-agent>
 
 ## Maintainers
 
 | Name | Email | Url |
 | ---- | ------ | --- |
-| oss-ddm |  |  |
+| DEV Team |  |  |
 
 ## Source Code
 
-* <https://github.com/epam>
+* <https://github.com/epam/dsdp-tekton-java-agent>
 

@@ -5,7 +5,7 @@ type: application
 version: 1.9.10
 appVersion: 1.0.0
 sources:
-  - https://github.com/epam
-home: OSS-DDM
+  - https://github.com/epam/dsdp-tekton-java-agent
+home: https://github.com/epam/dsdp-tekton-java-agent
 maintainers:
-  - name: oss-ddm
+  - name: DEV Team
